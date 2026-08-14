@@ -1,6 +1,6 @@
 USE EmployeeManagement;
 GO
-/*--SELECT 
+SELECT 
 FROM Employees
 WHERE EmployeeID = 10;
 
